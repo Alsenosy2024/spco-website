@@ -2,7 +2,7 @@ export const projectsData = [
   {
     id: "m670",
     title: {
-      en: "Towers Yousur 690",
+      en: "Yosr Towers 690",
       ar: "أبراج يسر 690"
     },
     location: {
@@ -24,7 +24,7 @@ export const projectsData = [
       ar: "شركة عالية الإعمار"
     },
     code: "M670",
-    image: "/images/project-m670.jpg",
+    image: "/images/projects/yosr-690/1a72fcfa.jpg",
     category: "mixed-use"
   },
   {
@@ -34,49 +34,137 @@ export const projectsData = [
       ar: "مركز تجاري فاخر"
     },
     location: {
-      en: "Riyadh, Saudi Arabia",
-      ar: "الرياض، المملكة العربية السعودية"
+      en: "Al Olaya District, Riyadh",
+      ar: "حي العليا، الرياض"
     },
     description: {
-      en: "A high-end commercial hub designed to provide a premium shopping and dining experience.",
-      ar: "مركز تجاري راقي مصمم لتوفير تجربة تسوق وتناول طعام متميزة."
+      en: "A high-end commercial hub designed to provide a premium shopping and dining experience with modern facilities.",
+      ar: "مركز تجاري راقي مصمم لتوفير تجربة تسوق وتناول طعام متميزة مع مرافق حديثة."
     },
     specs: [
-      { label: { en: "Status", ar: "الحالة" }, value: { en: "Completed", ar: "منجز" } },
-      { label: { en: "Type", ar: "النوع" }, value: { en: "Commercial", ar: "تجاري" } }
+      { label: { en: "Construction Area", ar: "مساحة البناء" }, value: "32,000 m²" },
+      { label: { en: "Floor Area", ar: "المساحة الطابقية" }, value: "28,000 m²" },
+      { label: { en: "Floors", ar: "الأدوار" }, value: { en: "4 Floors + 2 Basements", ar: "4 طوابق + 2 بدروم" } },
+      { label: { en: "Status", ar: "الحالة" }, value: { en: "Completed", ar: "منجز" } }
     ],
     client: {
-      en: "Private Client",
-      ar: "عميل خاص"
+      en: "Saudi Investment Group",
+      ar: "مجموعة الاستثمار السعودية"
     },
     code: "C102",
-    image: "/images/hero-clean.jpg", // Placeholder using clean hero
+    image: "/images/projects/yosr-690/29103c8f.jpg",
     category: "commercial"
   },
   {
     id: "modern-villas",
     title: {
-      en: "Modern Residential Villas",
-      ar: "فلل سكنية حديثة"
+      en: "Al Nakheel Residential Villas",
+      ar: "فلل النخيل السكنية"
     },
     location: {
-      en: "Jeddah, Saudi Arabia",
-      ar: "جدة، المملكة العربية السعودية"
+      en: "Al Nakheel District, Jeddah",
+      ar: "حي النخيل، جدة"
     },
     description: {
-      en: "Contemporary residential villas featuring smart home technology and sustainable design.",
-      ar: "فلل سكنية معاصرة تتميز بتقنيات المنزل الذكي والتصميم المستدام."
+      en: "Contemporary residential villas featuring smart home technology and sustainable design with premium finishes.",
+      ar: "فلل سكنية معاصرة تتميز بتقنيات المنزل الذكي والتصميم المستدام مع تشطيبات فاخرة."
     },
     specs: [
-      { label: { en: "Status", ar: "الحالة" }, value: { en: "Under Construction", ar: "قيد الإنشاء" } },
-      { label: { en: "Type", ar: "النوع" }, value: { en: "Residential", ar: "سكني" } }
+      { label: { en: "Construction Area", ar: "مساحة البناء" }, value: "28,000 m²" },
+      { label: { en: "Units", ar: "الوحدات" }, value: { en: "24 Villas", ar: "24 فيلا" } },
+      { label: { en: "Floors", ar: "الأدوار" }, value: { en: "3 Floors Each", ar: "3 طوابق لكل فيلا" } },
+      { label: { en: "Status", ar: "الحالة" }, value: { en: "Completed", ar: "منجز" } }
     ],
     client: {
-      en: "Real Estate Developer",
-      ar: "مطور عقاري"
+      en: "Dar Al Arkan Company",
+      ar: "شركة دار الأركان"
     },
     code: "R205",
-    image: "/images/services-clean.jpg", // Placeholder using clean services
+    image: "/images/projects/yosr-690/3096d924.jpg",
     category: "residential"
+  },
+  {
+    id: "shopping-mall",
+    title: {
+      en: "Modern Shopping Mall",
+      ar: "مركز التسوق الحديث"
+    },
+    location: {
+      en: "Al Malqa District, Riyadh",
+      ar: "حي الملقا، الرياض"
+    },
+    description: {
+      en: "A state-of-the-art shopping destination featuring international brands, entertainment zones, and gourmet dining options.",
+      ar: "وجهة تسوق متطورة تضم علامات تجارية عالمية ومناطق ترفيهية وخيارات طعام راقية."
+    },
+    specs: [
+      { label: { en: "Construction Area", ar: "مساحة البناء" }, value: "55,000 m²" },
+      { label: { en: "Retail Spaces", ar: "المحلات" }, value: { en: "200+ Stores", ar: "أكثر من 200 محل" } },
+      { label: { en: "Floors", ar: "الأدوار" }, value: { en: "4 Floors + Parking", ar: "4 طوابق + مواقف" } },
+      { label: { en: "Status", ar: "الحالة" }, value: { en: "Completed", ar: "منجز" } }
+    ],
+    client: {
+      en: "Arabian Centers Company",
+      ar: "شركة المراكز العربية"
+    },
+    code: "M301",
+    image: "/images/projects/yosr-690/46524da9.jpg",
+    category: "commercial"
+  },
+  {
+    id: "residential-tower",
+    title: {
+      en: "Al Yasmin Residential Tower",
+      ar: "برج الياسمين السكني"
+    },
+    location: {
+      en: "Al Yasmin District, Riyadh",
+      ar: "حي الياسمين، الرياض"
+    },
+    description: {
+      en: "A premium residential tower offering luxury apartments with panoramic city views and world-class amenities.",
+      ar: "برج سكني فاخر يوفر شققاً فخمة مع إطلالات بانورامية على المدينة ومرافق عالمية المستوى."
+    },
+    specs: [
+      { label: { en: "Construction Area", ar: "مساحة البناء" }, value: "18,000 m²" },
+      { label: { en: "Units", ar: "الوحدات" }, value: { en: "120 Apartments", ar: "120 شقة" } },
+      { label: { en: "Floors", ar: "الأدوار" }, value: { en: "25 Floors", ar: "25 طابق" } },
+      { label: { en: "Status", ar: "الحالة" }, value: { en: "Under Construction", ar: "قيد الإنشاء" } }
+    ],
+    client: {
+      en: "Yosr Real Estate Development",
+      ar: "شركة يسر للتطوير العقاري"
+    },
+    code: "R401",
+    image: "/images/projects/yosr-690/5ddd7738.jpg",
+    category: "residential"
+  },
+  {
+    id: "business-park",
+    title: {
+      en: "King Abdullah Business Park",
+      ar: "مجمع الملك عبدالله للأعمال"
+    },
+    location: {
+      en: "King Abdullah Road, Riyadh",
+      ar: "طريق الملك عبدالله، الرياض"
+    },
+    description: {
+      en: "A modern business park featuring Grade A office spaces, conference facilities, and integrated smart building systems.",
+      ar: "مجمع أعمال حديث يضم مساحات مكتبية من الدرجة الأولى ومرافق مؤتمرات وأنظمة مباني ذكية متكاملة."
+    },
+    specs: [
+      { label: { en: "Construction Area", ar: "مساحة البناء" }, value: "42,000 m²" },
+      { label: { en: "Office Spaces", ar: "المكاتب" }, value: { en: "150+ Units", ar: "أكثر من 150 وحدة" } },
+      { label: { en: "Floors", ar: "الأدوار" }, value: { en: "12 Floors", ar: "12 طابق" } },
+      { label: { en: "Status", ar: "الحالة" }, value: { en: "Completed", ar: "منجز" } }
+    ],
+    client: {
+      en: "Ministry of Commerce",
+      ar: "وزارة التجارة"
+    },
+    code: "B501",
+    image: "/images/projects/yosr-690/70e37a2e.jpg",
+    category: "commercial"
   }
 ];

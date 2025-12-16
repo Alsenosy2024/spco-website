@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765898856432,
+      "tag": "0000_charming_turbo",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765898924351,
+      "tag": "0001_fantastic_starbolt",
+      "breakpoints": true
+    }
+  ]
+}
