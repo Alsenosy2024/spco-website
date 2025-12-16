@@ -16,7 +16,7 @@ export default function Hero() {
           className="w-full h-full"
         >
           <img 
-            src="/images/hero-main.jpg" 
+            src="/images/hero-clean.jpg" 
             alt="SPCO Construction" 
             className="w-full h-full object-cover"
           />
@@ -29,10 +29,10 @@ export default function Hero() {
       {/* Content */}
       <div className="container relative z-10 px-4">
         <motion.div 
-          initial={{ opacity: 0, y: 50 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 0.2 }}
-          className={`max-w-3xl ${dir === 'rtl' ? 'text-right' : 'text-left'}`}
+          initial={{ opacity: 0, y: 50, x: dir === 'rtl' ? 50 : -50 }}
+          animate={{ opacity: 1, y: 0, x: 0 }}
+          transition={{ duration: 1, ease: "easeOut" }}
+          className={`max-w-4xl ${dir === 'rtl' ? 'text-right' : 'text-left'}`}
         >
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
             {t('hero.title')}

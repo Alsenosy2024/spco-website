@@ -32,7 +32,7 @@ export default function Services() {
     <section id="services" className="py-20 bg-[var(--color-spco-grey)] relative">
       {/* Background Image Overlay */}
       <div className="absolute inset-0 opacity-5 pointer-events-none">
-        <img src="/images/services-bg.jpg" alt="Background" className="w-full h-full object-cover grayscale" />
+        <img src="/images/services-clean.jpg" alt="Background" className="w-full h-full object-cover grayscale" />
       </div>
 
       <div className="container mx-auto px-4 relative z-10">
@@ -51,7 +51,7 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl transition-shadow border-t-4 border-transparent hover:border-[var(--color-spco-gold)] group"
+              className="bg-white p-8 rounded-lg shadow-lg hover:shadow-2xl transition-all duration-500 border-t-4 border-transparent hover:border-[var(--color-spco-gold)] group hover:-translate-y-2"
             >
               <div className="text-[var(--color-spco-gold)] mb-6 group-hover:scale-110 transition-transform duration-300">
                 {service.icon}
